@@ -14,6 +14,7 @@
 <p>
   <a href="https://a7s.ai"><img src="https://img.shields.io/badge/Website-a7s.ai-141112?style=for-the-badge" alt="Website" /></a>
   <a href="https://a7s.ai/share/demo"><img src="https://img.shields.io/badge/Live_Demo-Explore-A8423F?style=for-the-badge" alt="Live Demo" /></a>
+  <a href="https://github.com/A7s-AI/a7s"><img src="https://img.shields.io/badge/Docs_%26_Issues-A7s--AI%2Fa7s-A8423F?style=for-the-badge" alt="Docs and Issues" /></a>
   <a href="https://a7s.ai/docs"><img src="https://img.shields.io/badge/Docs-a7s.ai%2Fdocs-141112?style=for-the-badge" alt="Docs" /></a>
   <a href="https://a7s.ai/pricing"><img src="https://img.shields.io/badge/Pricing-Free_%2F_%249_Indie-141112?style=for-the-badge" alt="Pricing" /></a>
   <a href="https://x.com/bourneliu66"><img src="https://img.shields.io/badge/X-@bourneliu66-141112?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
@@ -55,7 +56,7 @@
 
 Created by **Liu Xiaopai (刘小排)** and the **Raphael AI** team (**RAPHAEL AI PTE. LTD.**, Singapore), A7s is the exact analytics stack we built for — and run in production across — our own multi-million-visitor global products including **Raphael AI**.
 
-> **Note on source availability:** The A7s core platform repository is **private** (closed-source). This organization page is our public product home, documentation hub, and community doorway. You can sign up free at **[a7s.ai](https://a7s.ai)** or explore the **[live public demo](https://a7s.ai/share/demo)** without creating an account.
+> **Note on source availability:** The A7s core platform repository is **private** (closed-source), while all 8-locale official documentation, community issue tracking, and release notes live publicly in **[`A7s-AI/a7s`](https://github.com/A7s-AI/a7s)** (live version API: [`a7s.ai/api/version`](https://a7s.ai/api/version)). You can sign up free at **[a7s.ai](https://a7s.ai)** or explore the **[live public demo](https://a7s.ai/share/demo)** without creating an account.
 
 ---
 
@@ -101,12 +102,12 @@ One fast, calm single-page screen — zero nested ad-tech menus. Compare human v
   Visits from **ChatGPT, Perplexity, Claude, Gemini, Microsoft Copilot, DeepSeek, Grok, Meta AI, Manus, Doubao (豆包), Kimi, Yuanbao (元宝), Qwen (千问), Metaso (秘塔), ChatGLM / Z.ai, MiniMax, Coze, Dify**, and more appear cleanly under **AI Assistants** instead of disappearing into Direct or generic referrals.
 - **Revenue Beside Every Source (Anti-Spoof Locked)**
   Native integrations for **Waffo Pancake, Stripe, Creem, and Dodo Payments** with **365-day historical backfill**, **6-hour automatic reconciliation**, **Live Webhook Delivery Inspector**, daily ECB USD conversion, and server-side revenue locking that blocks spoofed browser payment events.
-- **Native MCP Server & Agent-First Docs**
-  Connect **`https://a7s.ai/mcp`** over Streamable HTTP (OAuth 2.1 or workspace API key) to **Claude Code, Claude Desktop, ChatGPT, Cursor, or VS Code**. Query 7 read-only tools (`list_sites`, `get_top_stats`, `get_timeseries`, `get_breakdown`, `get_ai_readers`, `get_realtime`, `get_revenue`). Every docs page is served as clean Markdown (`*.md`) and indexed at [`/llms.txt`](https://a7s.ai/llms.txt).
+- **Native MCP Server (41 Tools) & Ask AI**
+  Connect **`https://a7s.ai/mcp`** over Streamable HTTP (OAuth 2.1 or workspace API key) to **Claude Code, Claude Desktop, ChatGPT, Cursor, Codex, OpenClaw, or VS Code**. Query **41 native tools** (**18** core analytics, workspace, session quality, AI reader, revenue, GSC, Cloudflare & annotation tools + **23** SEO & AI Growth Intelligence tools) with 3-tier permission scopes (`stats:read`, `site:write`, `intelligence:spend`). Click **Ask AI** on any dashboard to export a **19-section** Markdown intelligence packet with an optional read-only API key. Every docs page is served as clean Markdown (`*.md`) and indexed at [`/llms.txt`](https://a7s.ai/llms.txt).
 - **Full-Stack Growth Integrations**
-  - **Google Search Console**: instant 30-day sync + automatic **16-month backfill** + 4 SEO opportunity radars (*High impressions / low CTR*, *Quick wins*, *Declining queries*, *Cannibalization*).
+  - **Google Search Console**: instant 30-day sync + automatic **16-month backfill** + 4 SEO opportunity radars (*Striking Distance*, *AI Overview Risk*, *Content Decay*, *Cannibalization*).
   - **Cloudflare Edge & AI Crawlers**: snapshots every **6 hours** and archives permanently in ClickHouse (overcoming Cloudflare Free's 24h crawler / 30d edge retention), complete with verified AI crawler hits and `4xx`/`5xx` error path radars.
-  - **Safe Side-by-Side Migration from 12 Tools**: 1-click GA4 OAuth history import (with automatic cutover date to prevent double counting), 1-click Plausible `.zip` import, plus two-step AI agent prompts for **Umami, DataFast, PostHog, Vercel, Cloudflare, Matomo, Fathom, Simple Analytics, Microsoft Clarity, and Baidu Tongji**.
+  - **1-Click Historical Import & Agent-Executable Migration**: import historical data cleanly from **GA4** (1-click Google OAuth or CSV), **Plausible** (full `.zip` archive in one click), **Umami** (raw `website_event` CSV auto-split into up to 8 daily tables + summary CSV), **Fathom**, **Simple Analytics**, and **Matomo** (`,` or `;` delimiters) — all with automatic cutover-date protection and SHA-256 deduplication — plus two-stage AI agent migration playbooks for 12 tools.
 - **Privacy Without Games & 8 Languages**
   Zero stored IP addresses, optional `data-cookieless` mode (daily rotating UTC salt), drop-in `plausible-event-name=` compatibility, and full interface & docs localization across 8 languages.
 
@@ -170,7 +171,7 @@ claude mcp add --transport http a7s https://a7s.ai/mcp
 
 > **Raphael AI 同款出品** · 由 **刘小排** 与 **Raphael AI 团队（RAPHAEL AI PTE. LTD.）** 打造，并已在 **Raphael AI** 等数百万月活出海产品上稳定自用。
 >
-> **关于开源说明**：A7s 核心代码仓库为**私有仓库（不开源）**，本组织主页作为公开产品窗口与文档入口。你可以直接访问 **[a7s.ai](https://a7s.ai)** 免费注册使用，或免登录体验 **[公开实时演示站](https://a7s.ai/share/demo)**。
+> **关于开源说明**：A7s 核心代码仓库为**私有仓库（不开源）**，全套 8 语种官方文档、更新日志与社区 Issue 反馈公开托管在 **[`A7s-AI/a7s`](https://github.com/A7s-AI/a7s)**（公网版本接口：[`a7s.ai/api/version`](https://a7s.ai/api/version)）。你可以直接访问 **[a7s.ai](https://a7s.ai)** 免费注册使用，或免登录体验 **[公开实时演示站](https://a7s.ai/zh/share/demo)**。
 
 ### 为什么做 A7s？
 
@@ -193,13 +194,13 @@ claude mcp add --transport http a7s https://a7s.ai/mcp
   完整识别 **ChatGPT、Perplexity、Claude、Gemini、Copilot、DeepSeek、Grok、Meta AI、Manus、豆包、Kimi、元宝、千问、秘塔、智谱 / Z.ai、MiniMax、扣子（Coze）、Dify** 等 41 个 AI 渠道，不再被吞进 Direct。
 - **不到 2 KB 的极轻前端脚本 + 服务端 AI 抓取**
   `a7s.js` 压缩后 `< 2 KB`（约为 GA4 的 1/25），原生支持 SPA 路由、出站链接、文件下载、滚动深度、`plausible-event-name=` 兼容及一键无 Cookie 模式（`data-cookieless`，零 IP 存储）。不执行 JS 的 AI 爬虫可通过服务端 `/api/collect` 或 Cloudflare 边缘归档一网打尽。
-- **原生 MCP 服务器，在写代码的对话里直接问数**
-  接入 `https://a7s.ai/mcp`（支持 OAuth 2.1 与 API Key），直连 **Claude Code、Claude Desktop、ChatGPT、Cursor、VS Code**，内置 7 个只读数据工具；全站文档支持纯净 Markdown（`*.md`）与 [`/llms.txt`](https://a7s.ai/llms.txt)，仪表盘内置 **Ask AI（⌘K）** 一键复制带实时只读 Key 的诊断 Prompt。
-- **四大收款渠道 + SEO + Cloudflare 全链路集成**
+- **原生 MCP 服务器（41 个工具）与 Ask AI，在写代码的对话里直接问数**
+  接入 `https://a7s.ai/mcp`（支持 OAuth 2.1 与 API Key），直连 **Claude Code、Claude Desktop、ChatGPT、Cursor、Codex、OpenClaw、VS Code**，内置 **41 个原生工具**（18 个核心流量/工作区/会话/AI 爬虫/收入/GSC/Cloudflare/标注工具 + 23 个 SEO & AI 增长智能工具），支持三级权限分级（`stats:read`、`site:write`、`intelligence:spend`）；全站文档支持纯净 Markdown（`*.md`）与 [`/llms.txt`](https://a7s.ai/llms.txt)，仪表盘右上角 **Ask AI** 一键复制 19 模块深度诊断包与可选只读密钥。
+- **四大收款渠道 + SEO + Cloudflare + 主流统计一键迁移**
   - **支付收入自动归因**：原生支持 **Waffo Pancake、Stripe、Creem、Dodo Payments**，支持 **365 天历史回填**、**每 6 小时自动对账**、实时 Webhook 投递检查器、每日 ECB 汇率折算美元，以及服务端防伪锁单（Anti-spoof lock）。
-  - **Google Search Console**：一键 OAuth 自动绑定，自动回填 **16 个月历史**，内置 **4 大 SEO 机会雷达**（高曝光低 CTR、快速提权词、下滑词、内部竞争词）。
+  - **Google Search Console**：一键 OAuth 自动绑定，自动回填 **16 个月历史**，内置 **4 大 SEO 机会雷达**（近前 3 潜力词、AI 摘要掉点预警、内容衰减、关键词内耗）。
   - **Cloudflare 永久归档**：每 **6 小时**自动抓取并永久存档至 ClickHouse，突破免费版 24 小时 / 30 天保留期限制，看清边缘缓存命中率、已验证 AI 爬虫与 `4xx`/`5xx` 异常路径。
-  - **12 款主流统计平滑迁移**：支持 GA4 一键历史导入（自动识别切分日期防重复计数）、Plausible 一键 `.zip` 导入，以及针对 Umami、DataFast、PostHog、Vercel、Cloudflare、Matomo、Fathom、Simple Analytics、Clarity、百度统计的双跑 AI Agent 迁移 Prompt。
+  - **主流统计历史数据一键导入 & Agent 可直接执行迁移**：原生支持 **GA4**（一键 Google OAuth 直连导入或 CSV）、**Plausible**（整包 `.zip` 直接上传导入 8 张表）、**Umami**（原始事件 CSV 自动拆解最多 8 张日表 + 汇总 CSV）、**Fathom**、**Simple Analytics**、**Matomo** 一键历史导入（自带防双计切分日期与 SHA-256 去重），以及 12 款统计工具的 Agent 双计迁移指南。
 
 ### 为独立开发者设计的定价
 
