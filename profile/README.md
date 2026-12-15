@@ -15,6 +15,8 @@
   <a href="https://a7s.ai"><img src="https://img.shields.io/badge/Website-a7s.ai-141112?style=for-the-badge" alt="Website" /></a>
   <a href="https://a7s.ai/share/demo"><img src="https://img.shields.io/badge/Live_Demo-Explore-A8423F?style=for-the-badge" alt="Live Demo" /></a>
   <a href="https://github.com/A7s-AI/a7s"><img src="https://img.shields.io/badge/Docs_%26_Issues-A7s--AI%2Fa7s-A8423F?style=for-the-badge" alt="Docs and Issues" /></a>
+  <a href="https://builder.a7s.ai/?utm_source=github&utm_medium=org_profile&utm_campaign=a7s_org_readme"><img src="https://img.shields.io/badge/a7S_Builder-MIT_Open--Source-A8423F?style=for-the-badge" alt="a7S Builder" /></a>
+  <a href="https://github.com/A7s-AI/a7s-builder"><img src="https://img.shields.io/badge/GitHub-A7s--AI%2Fa7s--builder-141112?style=for-the-badge&logo=github&logoColor=white" alt="a7S Builder Repository" /></a>
   <a href="https://a7s.ai/docs"><img src="https://img.shields.io/badge/Docs-a7s.ai%2Fdocs-141112?style=for-the-badge" alt="Docs" /></a>
   <a href="https://a7s.ai/pricing"><img src="https://img.shields.io/badge/Pricing-Free_%2F_%249_Indie-141112?style=for-the-badge" alt="Pricing" /></a>
   <a href="https://x.com/bourneliu66"><img src="https://img.shields.io/badge/X-@bourneliu66-141112?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
@@ -56,7 +58,16 @@
 
 Created by **Liu Xiaopai (刘小排)** and the **Raphael AI** team (**RAPHAEL AI PTE. LTD.**, Singapore), A7s is the exact analytics stack we built for — and run in production across — our own multi-million-visitor global products including **Raphael AI**.
 
-> **Note on source availability:** The A7s core platform repository is **private** (closed-source), while all 8-locale official documentation, community issue tracking, and release notes live publicly in **[`A7s-AI/a7s`](https://github.com/A7s-AI/a7s)** (live version API: [`a7s.ai/api/version`](https://a7s.ai/api/version)). You can sign up free at **[a7s.ai](https://a7s.ai)** or explore the **[live public demo](https://a7s.ai/share/demo)** without creating an account.
+> **Note on source availability:** The **A7s.ai** core analytics platform is **closed-source** (private), while all 8-locale official documentation, MIT-licensed Agent Skills, community issue tracking, and release notes live publicly in **[`A7s-AI/a7s`](https://github.com/A7s-AI/a7s)** (live version API: [`a7s.ai/api/version`](https://a7s.ai/api/version)). Our sibling full-stack generator, **[a7S Builder](https://builder.a7s.ai/?utm_source=github&utm_medium=org_profile&utm_campaign=a7s_org_readme)**, is **MIT open-source** in **[`A7s-AI/a7s-builder`](https://github.com/A7s-AI/a7s-builder)**.
+
+## Our Products
+
+Two focused tools forming one build-and-grow loop for indie makers and coding agents:
+
+| Product | What It Does | License &amp; Links |
+| :--- | :--- | :--- |
+| **[A7s.ai (A7s Analytics)](https://a7s.ai)** | Lightweight web, AI traffic, and revenue analytics (`< 2 KB` script, 248 AI/bot detection rules, 41 global &amp; CN AI assistants, 41 native MCP tools, Waffo / Stripe / Creem / Dodo attribution). | **Closed-source** hosted platform · Public docs, MIT Agent Skills &amp; issues: [`A7s-AI/a7s`](https://github.com/A7s-AI/a7s) · [Live Demo](https://a7s.ai/share/demo) |
+| **[a7S Builder](https://builder.a7s.ai/?utm_source=github&utm_medium=org_profile&utm_campaign=a7s_org_readme)** | **MIT open-source**, agent-native full-stack AI product generator — Cloudflare Workers + D1 + R2 + `cf` CLI, Stripe / Dodo / Waffo payments, 8 languages, and built-in A7s.ai growth loop. | **MIT Open-Source** · [`A7s-AI/a7s-builder`](https://github.com/A7s-AI/a7s-builder) · Agent playbook: [`builder.a7s.ai/start.md`](https://builder.a7s.ai/start.md) |
 
 ---
 
@@ -171,7 +182,16 @@ claude mcp add --transport http a7s https://a7s.ai/mcp
 
 > **Raphael AI 同款出品** · 由 **刘小排** 与 **Raphael AI 团队（RAPHAEL AI PTE. LTD.）** 打造，并已在 **Raphael AI** 等数百万月活出海产品上稳定自用。
 >
-> **关于开源说明**：A7s 核心代码仓库为**私有仓库（不开源）**，全套 8 语种官方文档、更新日志与社区 Issue 反馈公开托管在 **[`A7s-AI/a7s`](https://github.com/A7s-AI/a7s)**（公网版本接口：[`a7s.ai/api/version`](https://a7s.ai/api/version)）。你可以直接访问 **[a7s.ai](https://a7s.ai)** 免费注册使用，或免登录体验 **[公开实时演示站](https://a7s.ai/zh/share/demo)**。
+> **关于开源说明**：**A7s.ai** 核心分析平台为**闭源托管产品（不开源）**，其全套 8 语种官方文档、MIT 开源 Agent Skills、更新日志与社区 Issue 公开托管在 **[`A7s-AI/a7s`](https://github.com/A7s-AI/a7s)**（公网版本接口：[`a7s.ai/api/version`](https://a7s.ai/api/version)）；同属本组织的全栈 AI 产品生成器 **[a7S Builder](https://builder.a7s.ai/zh/?utm_source=github&utm_medium=org_profile&utm_campaign=a7s_org_readme&utm_content=zh)** 为 **MIT 开源**，完整代码公开于 **[`A7s-AI/a7s-builder`](https://github.com/A7s-AI/a7s-builder)**。
+
+### 组织产品矩阵
+
+围绕独立开发者与编程 Agent 打造的「构建 → 增长」双产品闭环：
+
+| 产品 | 定位与核心能力 | 开源边界与入口 |
+| :--- | :--- | :--- |
+| **[A7s.ai (A7s Analytics)](https://a7s.ai)** | 为 AI Agent 时代打造的轻量网站、AI 流量与收入分析平台（`< 2 KB` 脚本、248 条 AI/机器人规则、41 个中英文 AI 助手、41 个原生 MCP 工具、Waffo / Stripe / Creem / Dodo 收入归因）。 | **闭源托管平台** · 公开文档、MIT Agent Skills 与 Issue：[`A7s-AI/a7s`](https://github.com/A7s-AI/a7s) · [公开演示站](https://a7s.ai/zh/share/demo) |
+| **[a7S Builder](https://builder.a7s.ai/zh/?utm_source=github&utm_medium=org_profile&utm_campaign=a7s_org_readme&utm_content=zh)** | **MIT 开源**、Agent 原生全栈 AI 产品生成器 —— 开箱集成 Cloudflare Workers + D1 + R2 + `cf` CLI、Stripe / Dodo / Waffo 支付、8 语国际化与内置 A7s.ai 增长闭环。 | **MIT 开源** · 仓库 [`A7s-AI/a7s-builder`](https://github.com/A7s-AI/a7s-builder) · Agent 启动手册 [`builder.a7s.ai/start.md`](https://builder.a7s.ai/start.md) |
 
 ### 为什么做 A7s？
 
@@ -233,6 +253,7 @@ claude mcp add --transport http a7s https://a7s.ai/mcp
       </p>
       <ul>
         <li><strong>Website / 官网</strong>：<a href="https://a7s.ai">https://a7s.ai</a></li>
+        <li><strong>a7S Builder (MIT Open-Source)</strong>：<a href="https://builder.a7s.ai/?utm_source=github&utm_medium=org_profile&utm_campaign=a7s_org_readme">builder.a7s.ai</a> · <a href="https://github.com/A7s-AI/a7s-builder">GitHub</a></li>
         <li><strong>Live Demo / 实时演示</strong>：<a href="https://a7s.ai/share/demo">https://a7s.ai/share/demo</a></li>
         <li><strong>Docs / 文档</strong>：<a href="https://a7s.ai/docs">https://a7s.ai/docs</a></li>
         <li><strong>X (Twitter)</strong>：<a href="https://x.com/bourneliu66">@bourneliu66</a></li>
